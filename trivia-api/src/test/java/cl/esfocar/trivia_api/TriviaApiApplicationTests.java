@@ -7,7 +7,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 class TriviaApiApplicationTests {
 
 	@Test
-	void contextLoads() {
+	void cargaLasDiezPreguntas(
+			@org.springframework.beans.factory.annotation.Autowired cl.esfocar.trivia_api.repository.PreguntaRepository repo) {
+		org.junit.jupiter.api.Assertions.assertEquals(10, repo.count());
 	}
 
 }
